@@ -22,10 +22,10 @@ The simulation repeats these steps at each time step:
 ![LIF simulation - Discrete](assets/lif_demo.png)
 
 ### Example 2: Heaviside Step Current 
-![LIF simulation - Heaviside](assets/heaviside.png)
+![LIF simulation - Heaviside](assets/heaviside_demo.png)
 
 ### Example 3: Sinusoidal Step Current 
-![LIF simulation - Sinusoidal](assets/sinusoidal.png)
+![LIF simulation - Sinusoidal](assets/sinusoidal_demo.png)
 
 ## Run
 ```console
