@@ -26,5 +26,4 @@ axes[1].set_ylabel(r"$\Delta u(t)/\vartheta$")
 axes[1].legend(loc="lower right")
  
 fig.tight_layout()
-fig.savefig("lif_demo.png", dpi=150)
 plt.show()
