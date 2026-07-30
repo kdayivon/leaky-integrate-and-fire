@@ -7,10 +7,29 @@ This simulation follows the book's model where sbthreshold dynamics (integrated 
 The run() methodes takes either a current array or a callable I(t), in order to drive it with constant, step, sinusoidal, or noisy input. In this example, we reproduce Fig. 1.9A, where normalized units 
 (u_rest = 0, theta=1) with constant IO=1.5, giving perfectly regular firing (ISI = 10.99ms) since with constant input the trajectory always restarts from the same u_r and recharges identically each time. 
 
+The simulation repeats these steps at each time step:
+
+1. Read the current input `I`
+2. Compute how the membrane potential changes 
+3. Update the membrane using the Euler method
+4. If the updated potential reaches or exceeds the threshold:
+    - record the spike time
+    - reset the potential to `u_reset`
+5. Continue until the total simulation time `T` is reached
+
 ## Demo Figure
-![LIF simulation](lif_demo.png)
+### Example 1: Discrete Step Current 
+![LIF simulation - Discrete](assets/lif_demo.png)
+
+### Example 2: Heaviside Step Current 
+![LIF simulation - Heaviside](assets/heaviside.png)
+
+### Example 3: Sinusoidal Step Current 
+![LIF simulation - Sinusoidal](assets/sinusoidal.png)
 
 ## Run
 ```console
-$ py main.py
+$ py discrete_time.py
+$ py heaviside.py
+$ py sinusoidal.py
 ```
