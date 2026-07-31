@@ -1,7 +1,7 @@
 from lif import LIF 
 import matplotlib.pyplot as plt
 
-neuron = LIF(10.0, 1.0, 0.0, 1.0, 0.0, 0.01)
+neuron = LIF(10.0, 1.0, 0.0, 1.0, 0.0, 0, 0.01)
 T = 100.0
 I0 = 1.5
 n_steps = int(round(T/neuron.dt))
