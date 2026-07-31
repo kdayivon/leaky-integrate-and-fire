@@ -26,15 +26,16 @@ fig, axes = plt.subplots(2, 1, figsize=(9, 6), sharex=True,
  
 # top: input current
 axes[0].plot(t, I[:len(t)], color="tab:orange", lw=1.5)
-axes[0].set_ylabel(r"$I_0$")
-axes[0].set_ylim(0, 4.0 * 1.3)
+axes[0].set_ylabel("Input current")
+axes[0].set_xlabel("t[ms]")
+axes[0].set_ylim(0.0, 4.0 * 1.3)
 axes[0].set_title("Leaky Integrate-and-Fire neuron (Sinusoidal Step Current)")
  
 # bottom: membrane potential, normalized by threshold as in Fig. 1.9A
-axes[1].plot(t, u, color="tab:blue", lw=1.2)
-axes[1].axhline(neuron.theta, color="k", ls="--", lw=1, label=r"threshold $\vartheta$")
-axes[1].set_xlabel(r"t  (ms, in units of $\tau_m$)")
-axes[1].set_ylabel(r"$\Delta u(t)/\vartheta$")
+axes[1].plot(t, u, color="tab:blue", lw=1.2, label=r"vm")
+axes[1].axhline(neuron.theta, color="red", ls="--", lw=1, label=r"threshold $\vartheta$")
+axes[1].set_xlabel("t[ms]")
+axes[1].set_ylabel("Membrane voltage [mV]")
 axes[1].legend(loc="lower right")
  
 fig.tight_layout()
